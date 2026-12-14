@@ -41,8 +41,8 @@ import com.mse.expensesplit.ui.theme.Dimens
 import com.mse.expensesplit.ui.theme.ExpenseSplitTheme
 
 /**
- * Home screen: the list of groups. A group is a trip, a flat-share or any
- * other set of people who split expenses together. Tap a row to open it,
+ * Home screen: list of groups. A group is a trip, flat-share, or any
+ * set of people splitting expenses together. Tap a row to open it,
  * tap + to create a new group.
  */
 @OptIn(ExperimentalMaterial3Api::class)
@@ -61,7 +61,7 @@ fun HomeScreen(
             FloatingActionButton(
                 onClick = { showCreateDialog = true }
             ) {
-                Icon(Icons.Filled.Add, contentDescription = "گروه جدید")
+                Icon(Icons.Filled.Add, contentDescription = "New group")
             }
         }
     ) { padding ->
@@ -73,7 +73,7 @@ fun HomeScreen(
                 contentAlignment = Alignment.Center
             ) {
                 Text(
-                    text = "هنوز گروهی ندارید.\nبرای شروع، با دکمهٔ + یک گروه بسازید.",
+                    text = "No groups yet.\nTap the + button to create one.",
                     style = MaterialTheme.typography.bodyLarge,
                     textAlign = androidx.compose.ui.text.style.TextAlign.Center
                 )
@@ -122,7 +122,7 @@ fun GroupRow(
             headlineContent = { Text(group.name, style = MaterialTheme.typography.titleMedium) },
             supportingContent = {
                 Text(
-                    "${group.members.size} نفر · ${group.expenses.size} خرج",
+                    "${group.members.size} members · ${group.expenses.size} expenses",
                     style = MaterialTheme.typography.bodyMedium
                 )
             }
@@ -156,9 +156,9 @@ private fun CreateGroupDialog(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(Dimens.spacingMd)
             ) {
-                Text("گروه جدید", style = MaterialTheme.typography.titleLarge)
+                Text("New Group", style = MaterialTheme.typography.titleLarge)
                 TextInput(
-                    label = "نام گروه",
+                    label = "Group name",
                     value = name,
                     onValueChange = { name = it }
                 )
@@ -167,12 +167,12 @@ private fun CreateGroupDialog(
                     horizontalArrangement = Arrangement.spacedBy(Dimens.spacingSm)
                 ) {
                     SecondaryButton(
-                        text = "انصراف",
+                        text = "Cancel",
                         onClick = onDismiss,
                         modifier = Modifier.weight(1f)
                     )
                     PrimaryButton(
-                        text = "ساخت",
+                        text = "Create",
                         onClick = { if (name.isNotBlank()) onConfirm(name.trim()) },
                         enabled = name.isNotBlank(),
                         modifier = Modifier.weight(1f)
@@ -198,7 +198,7 @@ private fun GroupRowPreview() {
         GroupRow(
             group = Group(
                 id = "1",
-                name = "سفر شمال",
+                name = "Northern trip",
                 members = emptyList(),
                 expenses = emptyList()
             ),

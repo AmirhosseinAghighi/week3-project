@@ -15,8 +15,8 @@ import androidx.compose.ui.text.style.TextAlign
 import com.mse.expensesplit.data.GroupStore
 
 /**
- * One open group: its members, its expenses and the settlement result that
- * says who should pay whom. Opened by tapping a group row on the home list.
+ * One open group: its members, expenses, and settlement result showing
+ * who should pay whom. Opened by tapping a group row on the home list.
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -27,7 +27,7 @@ fun GroupScreen(
 
     Scaffold(
         topBar = {
-            TopAppBar(title = { Text(group?.name ?: "گروه") })
+            TopAppBar(title = { Text(group?.name ?: "Group") })
         }
     ) { padding ->
         Box(
@@ -37,16 +37,16 @@ fun GroupScreen(
             contentAlignment = Alignment.Center
         ) {
             if (group == null) {
-                Text("گروه پیدا نشد", style = MaterialTheme.typography.bodyLarge)
+                Text("Group not found", style = MaterialTheme.typography.bodyLarge)
             } else if (group.expenses.isEmpty()) {
                 Text(
-                    "این گروه هنوز خرجی ندارد",
+                    "No expenses in this group yet.",
                     style = MaterialTheme.typography.bodyLarge,
                     textAlign = TextAlign.Center
                 )
             } else {
                 Text(
-                    "این گروه ${group.expenses.size} خرج دارد",
+                    "This group has ${group.expenses.size} expenses.",
                     style = MaterialTheme.typography.bodyLarge,
                     textAlign = TextAlign.Center
                 )

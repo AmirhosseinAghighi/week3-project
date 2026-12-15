@@ -119,6 +119,6 @@ docs/
 4. ⬜ Wire form → GroupStore → SettlementCalculator
 5. ⬜ Show expense list and settlement result on GroupScreen
 6. ⬜ Have your coding agent record the required demo on an emulator or Android device using ADB.
-7. ⬜ Submit `Week3_{STUDENT_NUMBER}.zip` with the demo video, built debug APK, and full project code, including your `AGENTS.md`.
+7. ⬜ Push your code and `AGENTS.md` to your public GitHub fork. Submit `Week3_{STUDENT_NUMBER}.zip` with `transcript.md`, `repo.txt`, `app-debug.apk`, and `demo.mp4` as described in the [submission instructions](README.md#تحویل-تمرین).
 
 Good luck! 🎓

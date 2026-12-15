@@ -32,4 +32,6 @@ For the end-to-end check, create a group and add Sara, Ali, and Nima. Submit an 
 
 The demo video is required. Have your coding agent run the end-to-end check on an emulator or Android device and record the screen with ADB. The recording should show group creation, adding members, form validation, and the saved expense and transfers on the receipt.
 
-Submit `Week3_{STUDENT_NUMBER}.zip` with the demo video, the built debug APK, and the complete source project, including your `AGENTS.md` at the project root.
+Fork the [starter repository](https://github.com/AmirhosseinAghighi/week3-project) on GitHub. Keep your fork public and push your finished code and `AGENTS.md` to it.
+
+Submit `Week3_{STUDENT_NUMBER}.zip` with `transcript.md` (the Markdown export of your OpenCode conversations for this exercise), `repo.txt` (the URL of your public fork), `app-debug.apk`, and `demo.mp4`. In each relevant OpenCode terminal session, run `/export`, choose Markdown, and save the result. If you used multiple sessions, combine their exports in order in `transcript.md`.

@@ -51,7 +51,7 @@ Installed and tested on Samsung Galaxy device (Android 15). Persian RTL layout c
 4. **Expense list & settlement display** — show results on GroupScreen
 5. **Required demo video** — have the coding agent use ADB to record group creation, member entry, expense validation, and settlement on a device or emulator.
 
-Submit `Week3_{STUDENT_NUMBER}.zip` with the video, the built debug APK, and the full source project, including the student's `AGENTS.md`.
+Students push their code and `AGENTS.md` to a public fork of the starter repository. They submit `Week3_{STUDENT_NUMBER}.zip` with their OpenCode Markdown transcript, a text file with the public fork URL, the built debug APK, and the demo video. See the [submission instructions](README.md#تحویل-تمرین) for file names and the transcript export steps.
 
 ## 🎯 Instructor Workflow
 
